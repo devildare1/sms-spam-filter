@@ -1,0 +1,532 @@
+{
+  "raw": {
+    "ham": 4827,
+    "spam": 747
+  },
+  "clean": {
+    "ham": 4517,
+    "spam": 642
+  },
+  "conflicting_groups_removed": 0,
+  "train_size": 4127,
+  "test_size": 1032,
+  "selected": "Linear SVM + stemming",
+  "explanation_model": "Linear SVM + stemming",
+  "rows": [
+    {
+      "model": "Majority baseline",
+      "cv_f1": 0.0,
+      "parameters": {},
+      "test": {
+        "accuracy": 0.875968992248062,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "mcc": 0.0,
+        "ham_fpr": 0.0,
+        "confusion_matrix": [
+          [
+            904,
+            0
+          ],
+          [
+            128,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "model": "Multinomial Naive Bayes",
+      "cv_f1": 0.9362211925893709,
+      "parameters": {
+        "classifier__alpha": "0.1"
+      },
+      "test": {
+        "accuracy": 0.9844961240310077,
+        "precision": 0.9745762711864406,
+        "recall": 0.8984375,
+        "f1": 0.9349593495934959,
+        "mcc": 0.9271624478431659,
+        "ham_fpr": 0.00331858407079646,
+        "confusion_matrix": [
+          [
+            901,
+            3
+          ],
+          [
+            13,
+            115
+          ]
+        ]
+      }
+    },
+    {
+      "model": "Logistic Regression",
+      "cv_f1": 0.9409488283118126,
+      "parameters": {
+        "classifier__C": "8",
+        "classifier__class_weight": "'balanced'"
+      },
+      "test": {
+        "accuracy": 0.9854651162790697,
+        "precision": 0.937984496124031,
+        "recall": 0.9453125,
+        "f1": 0.9416342412451362,
+        "mcc": 0.9333425515768959,
+        "ham_fpr": 0.008849557522123894,
+        "confusion_matrix": [
+          [
+            896,
+            8
+          ],
+          [
+            7,
+            121
+          ]
+        ]
+      }
+    },
+    {
+      "model": "Linear SVM",
+      "cv_f1": 0.9407345332865429,
+      "parameters": {
+        "classifier__C": "0.25",
+        "classifier__class_weight": "'balanced'"
+      },
+      "test": {
+        "accuracy": 0.9854651162790697,
+        "precision": 0.937984496124031,
+        "recall": 0.9453125,
+        "f1": 0.9416342412451362,
+        "mcc": 0.9333425515768959,
+        "ham_fpr": 0.008849557522123894,
+        "confusion_matrix": [
+          [
+            896,
+            8
+          ],
+          [
+            7,
+            121
+          ]
+        ]
+      }
+    },
+    {
+      "model": "K-Nearest Neighbors",
+      "cv_f1": 0.8912299397065058,
+      "parameters": {
+        "classifier__n_neighbors": "3",
+        "classifier__weights": "'distance'"
+      },
+      "test": {
+        "accuracy": 0.9757751937984496,
+        "precision": 0.9401709401709402,
+        "recall": 0.859375,
+        "f1": 0.8979591836734694,
+        "mcc": 0.8853959045195103,
+        "ham_fpr": 0.007743362831858407,
+        "confusion_matrix": [
+          [
+            897,
+            7
+          ],
+          [
+            18,
+            110
+          ]
+        ]
+      }
+    },
+    {
+      "model": "Decision Tree",
+      "cv_f1": 0.8334344622377851,
+      "parameters": {
+        "classifier__class_weight": "None",
+        "classifier__max_depth": "15"
+      },
+      "test": {
+        "accuracy": 0.9699612403100775,
+        "precision": 0.944954128440367,
+        "recall": 0.8046875,
+        "f1": 0.869198312236287,
+        "mcc": 0.85586522965531,
+        "ham_fpr": 0.00663716814159292,
+        "confusion_matrix": [
+          [
+            898,
+            6
+          ],
+          [
+            25,
+            103
+          ]
+        ]
+      }
+    },
+    {
+      "model": "Random Forest",
+      "cv_f1": 0.9205441862949162,
+      "parameters": {
+        "classifier__class_weight": "'balanced'",
+        "classifier__max_depth": "25"
+      },
+      "test": {
+        "accuracy": 0.9786821705426356,
+        "precision": 0.9818181818181818,
+        "recall": 0.84375,
+        "f1": 0.907563025210084,
+        "mcc": 0.8988783648781413,
+        "ham_fpr": 0.0022123893805309734,
+        "confusion_matrix": [
+          [
+            902,
+            2
+          ],
+          [
+            20,
+            108
+          ]
+        ]
+      }
+    },
+    {
+      "model": "AdaBoost",
+      "cv_f1": 0.779964792715415,
+      "parameters": {
+        "classifier__n_estimators": "100"
+      },
+      "test": {
+        "accuracy": 0.9515503875968992,
+        "precision": 0.9333333333333333,
+        "recall": 0.65625,
+        "f1": 0.7706422018348624,
+        "mcc": 0.7589219062846925,
+        "ham_fpr": 0.00663716814159292,
+        "confusion_matrix": [
+          [
+            898,
+            6
+          ],
+          [
+            44,
+            84
+          ]
+        ]
+      }
+    },
+    {
+      "model": "Gradient Boosting",
+      "cv_f1": 0.8484654558572637,
+      "parameters": {
+        "classifier__n_estimators": "100"
+      },
+      "test": {
+        "accuracy": 0.9709302325581395,
+        "precision": 0.9711538461538461,
+        "recall": 0.7890625,
+        "f1": 0.8706896551724138,
+        "mcc": 0.8603587288368493,
+        "ham_fpr": 0.00331858407079646,
+        "confusion_matrix": [
+          [
+            901,
+            3
+          ],
+          [
+            27,
+            101
+          ]
+        ]
+      }
+    },
+    {
+      "model": "Linear SVM + stop words",
+      "cv_f1": 0.9250180072028812,
+      "parameters": {
+        "classifier__C": "0.25",
+        "classifier__class_weight": "'balanced'",
+        "tfidf__analyzer": "Analyzer(remove_stop=True, stem=False)"
+      },
+      "test": {
+        "accuracy": 0.9825581395348837,
+        "precision": 0.9296875,
+        "recall": 0.9296875,
+        "f1": 0.9296875,
+        "mcc": 0.9197317477876106,
+        "ham_fpr": 0.00995575221238938,
+        "confusion_matrix": [
+          [
+            895,
+            9
+          ],
+          [
+            9,
+            119
+          ]
+        ]
+      }
+    },
+    {
+      "model": "Linear SVM + stemming",
+      "cv_f1": 0.9456258110605994,
+      "parameters": {
+        "classifier__C": "1",
+        "classifier__class_weight": "'balanced'",
+        "tfidf__analyzer": "Analyzer(remove_stop=False, stem=True)"
+      },
+      "test": {
+        "accuracy": 0.9883720930232558,
+        "precision": 0.9754098360655737,
+        "recall": 0.9296875,
+        "f1": 0.952,
+        "mcc": 0.9457417523010316,
+        "ham_fpr": 0.00331858407079646,
+        "confusion_matrix": [
+          [
+            901,
+            3
+          ],
+          [
+            9,
+            119
+          ]
+        ]
+      }
+    },
+    {
+      "model": "Linear SVM + both",
+      "cv_f1": 0.9265242849129273,
+      "parameters": {
+        "classifier__C": "1",
+        "classifier__class_weight": "'balanced'",
+        "tfidf__analyzer": "Analyzer(remove_stop=True, stem=True)"
+      },
+      "test": {
+        "accuracy": 0.9825581395348837,
+        "precision": 0.9435483870967742,
+        "recall": 0.9140625,
+        "f1": 0.9285714285714286,
+        "mcc": 0.9187906850559905,
+        "ham_fpr": 0.007743362831858407,
+        "confusion_matrix": [
+          [
+            897,
+            7
+          ],
+          [
+            11,
+            117
+          ]
+        ]
+      }
+    }
+  ],
+  "ham_terms": [
+    [
+      "me",
+      -0.986242412456908
+    ],
+    [
+      "my",
+      -0.8940522101484047
+    ],
+    [
+      "ok",
+      -0.814407261538355
+    ],
+    [
+      "it",
+      -0.715640574465433
+    ],
+    [
+      "gt",
+      -0.6884871941559291
+    ],
+    [
+      "later",
+      -0.6827787799576195
+    ],
+    [
+      "yup",
+      -0.6822519785229602
+    ],
+    [
+      "then",
+      -0.6565525760104264
+    ],
+    [
+      "lt",
+      -0.6528045616610302
+    ],
+    [
+      "can call",
+      -0.65106106591487
+    ],
+    [
+      "that",
+      -0.648612819405023
+    ],
+    [
+      "your call",
+      -0.6397366298742508
+    ]
+  ],
+  "spam_terms": [
+    [
+      "txt",
+      2.1333226137609635
+    ],
+    [
+      "call",
+      2.1199930395581084
+    ],
+    [
+      "text",
+      2.041087196251318
+    ],
+    [
+      "150p",
+      1.735405745600356
+    ],
+    [
+      "servic",
+      1.7113807731391626
+    ],
+    [
+      "uk",
+      1.6166770263954109
+    ],
+    [
+      "ringtonek",
+      1.5870088471673423
+    ],
+    [
+      "rington",
+      1.5454977688739255
+    ],
+    [
+      "tone",
+      1.4133825118089394
+    ],
+    [
+      "mobil",
+      1.3963969477388665
+    ],
+    [
+      "claim",
+      1.3963934636470372
+    ],
+    [
+      "won",
+      1.3467689073542997
+    ]
+  ],
+  "examples": [
+    {
+      "message": "Please call me when you get home.",
+      "intercept": -0.7846653604073752,
+      "contributions": [
+        [
+          "call",
+          0.3970032658131659
+        ],
+        [
+          "pleas call",
+          0.32388214629880274
+        ],
+        [
+          "call me",
+          -0.17377594331665008
+        ],
+        [
+          "me",
+          -0.16994378366100177
+        ],
+        [
+          "when",
+          -0.13964314851086387
+        ],
+        [
+          "home",
+          -0.10774386894240255
+        ],
+        [
+          "me when",
+          -0.10241739551883502
+        ],
+        [
+          "pleas",
+          0.0589116742129511
+        ],
+        [
+          "get",
+          -0.04172456783087767
+        ],
+        [
+          "when you",
+          -0.04061985846674639
+        ],
+        [
+          "you",
+          -0.013872343962700364
+        ],
+        [
+          "get home",
+          -0.005194668523947685
+        ],
+        [
+          "you get",
+          -0.0024123200215895664
+        ]
+      ],
+      "reconstructed_score": -0.8022161728380705,
+      "decision_score": -0.8022161728380705
+    },
+    {
+      "message": "Congratulations! Claim your free cash prize now.",
+      "intercept": -0.7846653604073752,
+      "contributions": [
+        [
+          "claim",
+          0.41518216896109766
+        ],
+        [
+          "prize",
+          0.34730519891097744
+        ],
+        [
+          "free",
+          0.2923933862866439
+        ],
+        [
+          "cash",
+          0.24376556206369585
+        ],
+        [
+          "now",
+          0.19040855815664506
+        ],
+        [
+          "your",
+          0.16826732411552042
+        ],
+        [
+          "claim your",
+          0.152165930181033
+        ],
+        [
+          "your free",
+          0.0966860477735457
+        ],
+        [
+          "congratul",
+          -0.0011915841673082901
+        ]
+      ],
+      "reconstructed_score": 1.1203172318744756,
+      "decision_score": 1.1203172318744754
+    }
+  ]
+}
