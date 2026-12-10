@@ -89,4 +89,4 @@ The bundled UCI SMS Spam Collection retains its own terms in [the dataset readme
 The external dataset and MiniLM encoder are obtained from their respective publishers under their terms.
 
 
-Note: This project would take around 10 minutes to set up. 
+Note: This project would take around **10 minutes** to set up. 
