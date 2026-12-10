@@ -87,3 +87,6 @@ To try the local desktop app, use a Python installation with Tk and run `python 
 The original project software is available under the [MIT License](LICENSE).
 The bundled UCI SMS Spam Collection retains its own terms in [the dataset readme](data/readme).
 The external dataset and MiniLM encoder are obtained from their respective publishers under their terms.
+
+
+Note: This project would take around 10 minutes to set up. 
