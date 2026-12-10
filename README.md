@@ -77,6 +77,11 @@ python -m jupyterlab SMS_Spam_Review.ipynb
 
 To try the local desktop app, use a Python installation with Tk and run `python app.py`. Paste a message and select **Check message**. **Save spam** writes flagged messages to `local/spam.sqlite3` as readable text. **Discard** clears the message from the app. **View archive** shows saved messages.
 
+## Contributors
+
+- [Syed Abdul Muqeet Ayaz](https://github.com/devildare1) led the software implementation and experiments.
+- [Aysha Jannat Itlee](https://github.com/AyshajItlee) led the report, documentation, and presentation.
+
 ## License
 
 The original project software is available under the [MIT License](LICENSE).
